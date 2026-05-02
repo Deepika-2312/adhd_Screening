@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NeuroPlay Kids – ADHD Screening & Behavioral Observation</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVIGATION BAR
+       ============================================================ -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a class="logo" data-page="landing">
+        <span class="logo-icon">&#9889;</span>
+        <span class="logo-text">NeuroPlay<span class="highlight">Kids</span></span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <!-- Links will be injected dynamically by JS based on auth state -->
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ============================================================
+       DISCLAIMER BANNER (shown on every page)
+       ============================================================ -->
+  <div class="disclaimer-bar" id="disclaimerBar">
+    <div class="container">
+      <span class="disclaimer-icon">&#9432;</span>
+      <p class="disclaimer-text">
+        This tool is intended only for behavioral screening and observation. It does not diagnose ADHD.
+        A qualified clinician must perform a complete evaluation.
+      </p>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       PAGE: LANDING
+       ============================================================ -->
+  <section class="page" id="page-landing">
+    <!-- Hero -->
+    <div class="hero">
+      <div class="container hero-content">
+        <div class="hero-text">
+          <span class="hero-badge">Screening & Behavioral Observation</span>
+          <h1>Understand Your Child's Play Through Science</h1>
+          <p class="hero-desc">
+            NeuroPlay Kids uses interactive games to observe and track behavioral patterns in children.
+            Simple, engaging, and parent-friendly — all from your browser.
+          </p>
+          <div class="hero-cta">
+            <button class="btn btn-primary" data-page="signup">Get Started Free</button>
+            <button class="btn btn-outline" data-page="about">Learn More</button>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-card">
+            <div class="hero-card-header">
+              <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+            </div>
+            <div class="hero-card-body">
+              <div class="hero-metric">
+                <span class="metric-label">Reaction Time</span>
+                <div class="metric-bar"><div class="metric-fill" style="width:78%"></div></div>
+                <span class="metric-value">0.42s</span>
+              </div>
+              <div class="hero-metric">
+                <span class="metric-label">Attention Score</span>
+                <div class="metric-bar"><div class="metric-fill teal" style="width:85%"></div></div>
+                <span class="metric-value">85%</span>
+              </div>
+              <div class="hero-metric">
+                <span class="metric-label">Focus Duration</span>
+                <div class="metric-bar"><div class="metric-fill purple" style="width:72%"></div></div>
+                <span class="metric-value">43s</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- How It Works -->
+    <div class="section how-it-works">
+      <div class="container">
+        <h2 class="section-title">How It Works</h2>
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-number">1</div>
+            <h3>Create a Profile</h3>
+            <p>Sign up and add your child's profile in seconds.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-number">2</div>
+            <h3>Play the Game</h3>
+            <p>Your child plays a fun target-catching game for 60 seconds.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-number">3</div>
+            <h3>Review Results</h3>
+            <p>Get a detailed behavioral observation summary and recommendations.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Feature Cards -->
+    <div class="section features">
+      <div class="container">
+        <h2 class="section-title">Key Features</h2>
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon">&#127918;</div>
+            <h3>Interactive Game</h3>
+            <p>Engaging target game designed to keep kids entertained while collecting data.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">&#128202;</div>
+            <h3>Behavioral Metrics</h3>
+            <p>Tracks reaction time, attention, impulsivity, focus, and more.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">&#128274;</div>
+            <h3>Private & Secure</h3>
+            <p>All data stays on your device. No cloud storage, no tracking.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">&#128176;</div>
+            <h3>100% Free</h3>
+            <p>No hidden costs. No subscriptions. Completely free to use.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">&#128221;</div>
+            <h3>Smart Reports</h3>
+            <p>Clear, parent-friendly reports with risk levels and recommendations.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">&#127758;</div>
+            <h3>Works Anywhere</h3>
+            <p>Runs in any modern browser on desktop, tablet, or phone.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Benefits -->
+    <div class="section benefits">
+      <div class="container">
+        <h2 class="section-title">Why NeuroPlay Kids?</h2>
+        <div class="benefits-grid">
+          <div class="benefit-card">
+            <div class="benefit-icon">&#10003;</div>
+            <p>Early observation of ADHD-related behaviors</p>
+          </div>
+          <div class="benefit-card">
+            <div class="benefit-icon">&#10003;</div>
+            <p>Non-intrusive, play-based assessment</p>
+          </div>
+          <div class="benefit-card">
+            <div class="benefit-icon">&#10003;</div>
+            <p>Instant, easy-to-understand results</p>
+          </div>
+          <div class="benefit-card">
+            <div class="benefit-icon">&#10003;</div>
+            <p>Track progress over multiple sessions</p>
+          </div>
+          <div class="benefit-card">
+            <div class="benefit-icon">&#10003;</div>
+            <p>Supports informed conversations with clinicians</p>
+          </div>
+          <div class="benefit-card">
+            <div class="benefit-icon">&#10003;</div>
+            <p>Built with research-informed metrics</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CTA -->
+    <div class="section cta-section">
+      <div class="container">
+        <h2>Ready to Get Started?</h2>
+        <p>Create your free account and start observing today.</p>
+        <button class="btn btn-primary btn-lg" data-page="signup">Create Account</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PAGE: LOGIN
+       ============================================================ -->
+  <section class="page page-hidden" id="page-login">
+    <div class="auth-page">
+      <div class="auth-card">
+        <h2>Welcome Back</h2>
+        <p class="auth-subtitle">Sign in to your parent account</p>
+        <form id="loginForm" class="auth-form">
+          <div class="form-group">
+            <label for="loginEmail">Email Address</label>
+            <input type="email" id="loginEmail" placeholder="parent@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="loginPassword">Password</label>
+            <input type="password" id="loginPassword" placeholder="Enter your password" required />
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Sign In</button>
+        </form>
+        <p class="auth-switch">
+          Don't have an account? <a href="#" data-page="signup">Sign Up</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PAGE: SIGNUP
+       ============================================================ -->
+  <section class="page page-hidden" id="page-signup">
+    <div class="auth-page">
+      <div class="auth-card">
+        <h2>Create Account</h2>
+        <p class="auth-subtitle">Sign up as a parent to get started</p>
+        <form id="signupForm" class="auth-form">
+          <div class="form-group">
+            <label for="signupName">Full Name</label>
+            <input type="text" id="signupName" placeholder="Jane Doe" required />
+          </div>
+          <div class="form-group">
+            <label for="signupEmail">Email Address</label>
+            <input type="email" id="signupEmail" placeholder="parent@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="signupPassword">Password</label>
+            <input type="password" id="signupPassword" placeholder="Create a strong password" required minlength="6" />
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Create Account</button>
+        </form>
+        <p class="auth-switch">
+          Already have an account? <a href="#" data-page="login">Sign In</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PAGE: DASHBOARD
+       ============================================================ -->
+  <section class="page page-hidden" id="page-dashboard">
+    <div class="container page-container">
+      <!-- Welcome Card -->
+      <div class="welcome-card" id="welcomeCard">
+        <h2>Welcome back, <span id="parentName">Parent</span>! &#128075;</h2>
+        <p>How is your child doing today? Let's observe and learn.</p>
+      </div>
+
+      <!-- Child Selector -->
+      <div class="child-selector-card" id="childSelectorCard">
+        <h3>Select a Child Profile</h3>
+        <div class="child-profiles-row" id="childProfilesRow">
+          <!-- Child profile cards injected by JS -->
+        </div>
+        <button class="btn btn-outline" data-page="add-child" id="addNewChildBtn">+ Add New Child</button>
+      </div>
+
+      <!-- Active Child Banner -->
+      <div class="active-child-banner" id="activeChildBanner" style="display:none;">
+        <p>Observing: <strong id="activeChildName">-</strong> (<span id="activeChildAge">-</span> years old)</p>
+        <button class="btn btn-sm btn-accent" id="changeChildBtn">Change</button>
+      </div>
+
+      <!-- Stats Cards -->
+      <div class="stats-section" id="statsSection">
+        <h3 class="section-subtitle">Latest Session Overview</h3>
+        <div class="stats-grid" id="statsGrid">
+          <div class="stat-card">
+            <div class="stat-icon" style="background:#e0f2fe;">&#9201;</div>
+            <div class="stat-info">
+              <span class="stat-label">Avg Reaction Time</span>
+              <span class="stat-value" id="statReaction">--</span>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon" style="background:#d1fae5;">&#128065;</div>
+            <div class="stat-info">
+              <span class="stat-label">Attention Score</span>
+              <span class="stat-value" id="statAttention">--</span>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon" style="background:#ede9fe;">&#128077;</div>
+            <div class="stat-info">
+              <span class="stat-label">Click Frequency</span>
+              <span class="stat-value" id="statClicks">--</span>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon" style="background:#fef3c7;">&#128269;</div>
+            <div class="stat-info">
+              <span class="stat-label">Missed Targets</span>
+              <span class="stat-value" id="statMissed">--</span>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon" style="background:#fee2e2;">&#9888;</div>
+            <div class="stat-info">
+              <span class="stat-label">Impulsive Clicks</span>
+              <span class="stat-value" id="statImpulsive">--</span>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon" style="background:#cffafe;">&#127919;</div>
+            <div class="stat-info">
+              <span class="stat-label">Focus Duration</span>
+              <span class="stat-value" id="statFocus">--</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Risk Level Banner -->
+      <div class="risk-banner" id="riskBanner">
+        <h3>Risk Level: <span id="riskLevelBadge" class="risk-badge">--</span></h3>
+        <p id="riskDescription">Start a session to see results.</p>
+      </div>
+
+      <!-- Progress & Chart -->
+      <div class="progress-section">
+        <h3 class="section-subtitle">Session Progress</h3>
+        <div class="progress-chart-container">
+          <canvas id="progressChart" width="600" height="250"></canvas>
+        </div>
+      </div>
+
+      <!-- Session History Table -->
+      <div class="history-section">
+        <h3 class="section-subtitle">Session History</h3>
+        <div class="table-wrapper">
+          <table class="history-table" id="historyTable">
+            <thead>
+              <tr>
+                <th>Date</th>
+                <th>Reaction Time</th>
+                <th>Attention</th>
+                <th>Clicks</th>
+                <th>Missed</th>
+                <th>Impulsive</th>
+                <th>Focus</th>
+                <th>Risk</th>
+              </tr>
+            </thead>
+            <tbody id="historyTableBody">
+              <!-- Rows injected by JS -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Recommendation Panel -->
+      <div class="recommendation-panel" id="recPanel">
+        <h3 class="section-subtitle">&#128161; Recommendation</h3>
+        <div class="rec-card" id="recCard">
+          <p id="recText">Complete a game session to receive personalized recommendations.</p>
+          <div class="rec-game-btns">
+            <button class="btn btn-primary" id="startGameBtn" data-page="game">&#127919; Target Click Game</button>
+            <button class="btn btn-accent" id="startMemoryBtn" data-page="memory">&#127183; Memory Flip Game</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PAGE: ADD CHILD PROFILE
+       ============================================================ -->
+  <section class="page page-hidden" id="page-add-child">
+    <div class="container page-container">
+      <div class="auth-card form-card">
+        <h2>Add Child Profile</h2>
+        <p class="auth-subtitle">Create a profile for your child</p>
+        <form id="addChildForm" class="auth-form">
+          <div class="form-group">
+            <label for="childName">Child's Name</label>
+            <input type="text" id="childName" placeholder="e.g. Alex" required />
+          </div>
+          <div class="form-group">
+            <label for="childAge">Age</label>
+            <input type="number" id="childAge" placeholder="e.g. 7" min="3" max="17" required />
+          </div>
+          <div class="form-group">
+            <label for="childGender">Gender (optional)</label>
+            <select id="childGender">
+              <option value="">Prefer not to say</option>
+              <option value="Male">Male</option>
+              <option value="Female">Female</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="childNotes">Notes (optional)</label>
+            <textarea id="childNotes" rows="3" placeholder="Any observations or concerns..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Save Profile</button>
+        </form>
+        <button class="btn btn-outline btn-block" data-page="dashboard">Back to Dashboard</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PAGE: GAME
+       ============================================================ -->
+  <section class="page page-hidden" id="page-game">
+    <div class="game-page">
+      <!-- Game Header -->
+      <div class="game-header">
+        <div class="game-info">
+          <span class="game-player">Playing as: <strong id="gamePlayerName">-</strong></span>
+          <button class="btn btn-sm btn-outline" data-page="dashboard">&#8592; Back</button>
+        </div>
+        <div class="game-stats" id="gameStats">
+          <div class="game-stat"><span class="gs-label">Time</span><span class="gs-value" id="gsTimer">60</span></div>
+          <div class="game-stat"><span class="gs-label">Hits</span><span class="gs-value" id="gsHits">0</span></div>
+          <div class="game-stat"><span class="gs-label">Missed</span><span class="gs-value" id="gsMissed">0</span></div>
+          <div class="game-stat"><span class="gs-label">Wrong</span><span class="gs-value" id="gsWrong">0</span></div>
+          <div class="game-stat"><span class="gs-label">Avg RT</span><span class="gs-value" id="gsRT">--</span></div>
+        </div>
+      </div>
+
+      <!-- Start Overlay -->
+      <div class="game-overlay" id="gameOverlay">
+        <div class="game-modal">
+          <h2>&#127918; Ready to Play?</h2>
+          <p>Targets will appear on the screen. Click the <strong style="color:#10b981;">GREEN</strong> circles as fast as you can!</p>
+          <div class="game-rules">
+            <p><span class="rule-icon good">&#10003;</span> Click <strong>GREEN</strong> targets to score points</p>
+            <p><span class="rule-icon bad">&#10007;</span> Do <strong>NOT</strong> click <strong>RED</strong> targets — they are distractors!</p>
+            <p><span class="rule-icon tip">&#9889;</span> Be fast AND accurate. You have <strong>60 seconds</strong>!</p>
+          </div>
+          <button class="btn btn-primary btn-lg" id="gameStartBtn">Start Game!</button>
+        </div>
+      </div>
+
+      <!-- Game Area -->
+      <div class="game-area" id="gameArea">
+        <!-- Targets spawned by JS -->
+      </div>
+
+      <!-- Game Over Overlay -->
+      <div class="game-overlay page-hidden" id="gameOverOverlay">
+        <div class="game-modal">
+          <h2>&#127881; Game Over!</h2>
+          <p>Great job! Here's how you did:</p>
+          <div class="game-summary" id="gameSummary">
+            <!-- Summary injected by JS -->
+          </div>
+          <div class="game-over-actions">
+            <button class="btn btn-primary" id="goResultsBtn">View Full Results</button>
+            <button class="btn btn-outline" id="playAgainBtn">Play Again</button>
+            <button class="btn btn-outline" data-page="dashboard">Go to Dashboard</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PAGE: MEMORY FLIP GAME
+       ============================================================ -->
+  <section class="page page-hidden" id="page-memory">
+    <div class="game-page">
+
+      <!-- Header -->
+      <div class="game-header">
+        <div class="game-info">
+          <span class="game-player">Playing as: <strong id="memPlayerName">-</strong></span>
+          <button class="btn btn-sm btn-outline" data-page="dashboard">&#8592; Back</button>
+        </div>
+        <div class="game-stats">
+          <div class="game-stat"><span class="gs-label">Time</span><span class="gs-value" id="memTimer">0:00</span></div>
+          <div class="game-stat"><span class="gs-label">Pairs</span><span class="gs-value" id="memPairs">0/8</span></div>
+          <div class="game-stat"><span class="gs-label">Moves</span><span class="gs-value" id="memMoves">0</span></div>
+          <div class="game-stat"><span class="gs-label">Mismatches</span><span class="gs-value" id="memMismatches">0</span></div>
+        </div>
+      </div>
+
+      <!-- Start Overlay -->
+      <div class="game-overlay" id="memStartOverlay">
+        <div class="game-modal">
+          <h2>&#127183; Memory Flip</h2>
+          <p>Find all <strong>8 matching pairs</strong> of cards as quickly as you can!</p>
+          <div class="game-rules">
+            <p><span class="rule-icon good">&#10003;</span> Flip two cards at a time</p>
+            <p><span class="rule-icon tip">&#9889;</span> Remember card positions to match faster</p>
+            <p><span class="rule-icon bad">&#10007;</span> Mismatches lower your Memory Score</p>
+          </div>
+          <button class="btn btn-primary btn-lg" id="memStartBtn">Start Game!</button>
+        </div>
+      </div>
+
+      <!-- Card Grid -->
+      <div class="memory-grid" id="memoryGrid">
+        <!-- Cards injected by JS -->
+      </div>
+
+      <!-- Game Over Overlay -->
+      <div class="game-overlay page-hidden" id="memOverOverlay">
+        <div class="game-modal">
+          <h2>&#127881; All Pairs Found!</h2>
+          <p>Excellent memory! Here's how you did:</p>
+          <div class="game-summary" id="memSummary">
+            <!-- Injected by JS -->
+          </div>
+          <div class="game-over-actions">
+            <button class="btn btn-primary" id="memGoResultsBtn">View Full Results</button>
+            <button class="btn btn-outline" id="memPlayAgainBtn">Play Again</button>
+            <button class="btn btn-outline" data-page="dashboard">Go to Dashboard</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+       ============================================================ -->
+  <section class="page page-hidden" id="page-results">
+    <div class="container page-container">
+      <div class="results-header">
+        <button class="btn btn-outline" data-page="dashboard">&#8592; Back to Dashboard</button>
+        <h2>Session Results</h2>
+      </div>
+
+      <!-- Big Result Summary -->
+      <div class="result-summary-card" id="resultSummaryCard">
+        <h3 id="resultChildName">-</h3>
+        <p id="resultDate">-</p>
+        <div class="risk-badge-large" id="riskBadgeLarge">--</div>
+      </div>
+
+      <!-- Metric Cards -->
+      <h3 class="section-subtitle">Detailed Metrics</h3>
+      <div class="stats-grid" id="resultStatsGrid">
+        <div class="stat-card">
+          <div class="stat-icon" style="background:#e0f2fe;">&#9201;</div>
+          <div class="stat-info"><span class="stat-label">Avg Reaction Time</span><span class="stat-value" id="rReaction">--</span></div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon" style="background:#d1fae5;">&#128065;</div>
+          <div class="stat-info"><span class="stat-label">Attention Score</span><span class="stat-value" id="rAttention">--</span></div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon" style="background:#ede9fe;">&#128077;</div>
+          <div class="stat-info"><span class="stat-label">Click Frequency</span><span class="stat-value" id="rClicks">--</span></div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon" style="background:#fef3c7;">&#128269;</div>
+          <div class="stat-info"><span class="stat-label">Missed Targets</span><span class="stat-value" id="rMissed">--</span></div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon" style="background:#fee2e2;">&#9888;</div>
+          <div class="stat-info"><span class="stat-label">Impulsive Clicks</span><span class="stat-value" id="rImpulsive">--</span></div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon" style="background:#cffafe;">&#127919;</div>
+          <div class="stat-info"><span class="stat-label">Focus Duration</span><span class="stat-value" id="rFocus">--</span></div>
+        </div>
+      </div>
+
+      <!-- Observations -->
+      <div class="observations-section">
+        <h3 class="section-subtitle">&#128269; Observations</h3>
+        <div id="observationsList" class="observations-list">
+          <!-- Observations injected by JS -->
+        </div>
+      </div>
+
+      <!-- Recommendations -->
+      <div class="results-recommendation">
+        <h3 class="section-subtitle">&#128161; Recommendation</h3>
+        <div class="rec-card" id="resultRecCard">
+          <p id="resultRecText">--</p>
+        </div>
+      </div>
+
+      <!-- Actions -->
+      <div class="results-actions">
+        <button class="btn btn-primary" data-page="game">Play Again</button>
+        <button class="btn btn-outline" data-page="dashboard">Go to Dashboard</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PAGE: RECOMMENDATIONS
+       ============================================================ -->
+  <section class="page page-hidden" id="page-recommendations">
+    <div class="container page-container">
+      <h2 class="section-title">Understanding Your Results</h2>
+      <div class="recommendations-grid">
+        <div class="rec-info-card low">
+          <div class="rec-level-badge low">Low Risk</div>
+          <h3>Continue Periodic Observation</h3>
+          <p>Your child's behavior patterns look typical. Continue observing occasionally and celebrate their strengths!</p>
+          <ul>
+            <li>Re-run the game every few weeks to track consistency</li>
+            <li>Keep notes on behavior at home and school</li>
+            <li>No immediate action needed</li>
+          </ul>
+        </div>
+        <div class="rec-info-card medium">
+          <div class="rec-level-badge medium">Medium Risk</div>
+          <h3>Assign Additional Task / Retest</h3>
+          <p>Some behaviors suggest mild inconsistency. Consider re-running the observation in a week or two.</p>
+          <ul>
+            <li>Have your child play again in 1-2 weeks</li>
+            <li>Compare results across multiple sessions</li>
+            <li>Observe behavior in different environments</li>
+            <li>Consider discussing with a school counselor</li>
+          </ul>
+        </div>
+        <div class="rec-info-card high">
+          <div class="rec-level-badge high">High Risk</div>
+          <h3>Recommend Professional Evaluation</h3>
+          <p>The observed behaviors suggest patterns consistent with ADHD symptoms. A professional evaluation is recommended.</p>
+          <ul>
+            <li>Schedule an appointment with a pediatrician or child psychologist</li>
+            <li>Bring your observation results to share</li>
+            <li>ADHD diagnosis requires comprehensive clinical assessment</li>
+            <li>Early intervention can make a significant difference</li>
+          </ul>
+        </div>
+      </div>
+      <div class="rec-actions">
+        <button class="btn btn-primary" data-page="dashboard">Back to Dashboard</button>
+        <button class="btn btn-outline" data-page="game">Play Again</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PAGE: ABOUT
+       ============================================================ -->
+  <section class="page page-hidden" id="page-about">
+    <div class="container page-container about-page">
+      <div class="about-hero">
+        <h2>About NeuroPlay Kids</h2>
+        <p>A browser-based behavioral observation tool designed to help parents understand their child's play patterns.</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-card">
+          <h3>&#9201; Reaction Time</h3>
+          <p>We measure how quickly your child responds when a target appears. Slower reaction times or high variability may indicate attention difficulties.</p>
+        </div>
+        <div class="about-card">
+          <h3>&#128065; Missed Targets</h3>
+          <p>When targets appear and are not clicked before disappearing, it may suggest lapses in sustained attention or visual tracking challenges.</p>
+        </div>
+        <div class="about-card">
+          <h3>&#128077; Click Behavior</h3>
+          <p>Clicking distractor targets (red circles) may suggest impulsive responding — a common behavioral pattern associated with ADHD symptoms.</p>
+        </div>
+        <div class="about-card">
+          <h3>&#127919; Focus Duration</h3>
+          <p>We track how long your child maintains active engagement with the game. Shorter focus periods may indicate difficulty sustaining attention.</p>
+        </div>
+        <div class="about-card full-width important">
+          <h3>&#9432; This Is NOT a Diagnosis System</h3>
+          <p>NeuroPlay Kids is a <strong>screening and observation tool only</strong>. It cannot and does not diagnose ADHD or any other condition.</p>
+          <p>A proper ADHD diagnosis requires a <strong>comprehensive clinical evaluation</strong> by a qualified healthcare professional, including interviews, rating scales, medical history, and behavioral observations across multiple settings.</p>
+          <p>If you have concerns about your child's behavior, please consult a pediatrician or child psychologist.</p>
+        </div>
+      </div>
+
+      <div class="about-cta">
+        <h3>Want to Learn More?</h3>
+        <p>Explore the platform by creating an account and running a session. All data stays on your device.</p>
+        <button class="btn btn-primary" data-page="signup">Get Started</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PAGE: 404 FALLBACK
+       ============================================================ -->
+  <section class="page page-hidden" id="page-404">
+    <div class="page-404">
+      <div class="page-404-content">
+        <h1>404</h1>
+        <h2>Oops! Page Not Found</h2>
+        <p>The page you're looking for doesn't exist or has been moved.</p>
+        <button class="btn btn-primary" data-page="landing">Go to Home</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="footer" id="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <span class="logo-icon">&#9889;</span>
+        <span>NeuroPlay<span class="highlight">Kids</span></span>
+      </div>
+      <div class="footer-links">
+        <a data-page="about">About</a>
+        <a data-page="landing">Home</a>
+      </div>
+      <p class="footer-note">&copy; 2026 NeuroPlay Kids. For screening purposes only. Not a diagnostic tool.</p>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       MODAL (Generic reusable modal)
+       ============================================================ -->
+  <div class="modal-backdrop page-hidden" id="modalBackdrop">
+    <div class="modal-content" id="modalContent">
+      <button class="modal-close" id="modalCloseBtn">&times;</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       JAVASCRIPT
+       ============================================================ -->
+  <script src="data.js"></script>
+  <script src="game.js"></script>
+  <script src="memory.js"></script>
+  <script src="dashboard.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
